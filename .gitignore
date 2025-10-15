@@ -1,0 +1,19 @@
+# Node/React
+node_modules/
+build/
+dist/
+.cache/
+
+# Env/Logs/IDE
+.env
+.env.*
+coverage/
+*.log
+.DS_Store
+.idea/
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
